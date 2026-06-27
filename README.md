@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📊 Mutual Fund Overview & Insights
 
 This mutual fund analysis project focuses on identifying top 30 schemes with high return and low risk using Python, Excel, and Power BI.
@@ -133,3 +134,6 @@ I’m always open to suggestions, improvements, or collaboration ideas.
 📧 Or drop an email: **niravtrivedi069@gmail.com**
 
 Your feedback helps me grow and build better data-driven solutions. Let’s connect and discuss ideas!
+=======
+# mutual-fund-analysis-Dashboard-Python-PowerBI
+>>>>>>> c615ff50223bc253b5836d48d6116f64a406d23c

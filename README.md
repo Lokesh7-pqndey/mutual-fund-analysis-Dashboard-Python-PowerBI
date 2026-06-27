@@ -127,13 +127,16 @@ I created a tool that helps both beginners and experts make **data-driven, low-r
 
 ### 🙌 Feedback Welcome
 
-Thank you for exploring my Mutual Fund Analysis project!  
-I’m always open to suggestions, improvements, or collaboration ideas.
+Thank you for exploring my **Mutual Fund Analysis Dashboard (Python + Power BI)** project!
 
-📩 Feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/trivedi-nirav-a1760424b)  
-📧 Or drop an email: **niravtrivedi069@gmail.com**
+I am always open to feedback, suggestions, collaboration opportunities, and discussions related to **Data Analytics, Power BI, Python, and Financial Analysis**.
 
-Your feedback helps me grow and build better data-driven solutions. Let’s connect and discuss ideas!
-=======
-# mutual-fund-analysis-Dashboard-Python-PowerBI
->>>>>>> c615ff50223bc253b5836d48d6116f64a406d23c
+📩 Feel free to connect with me on **LinkedIn**:
+https://www.linkedin.com/in/lokesh-pandey-2265b5218
+
+📧 Email: **[pandeylokesh87@gmail.com](mailto:pandeylokesh87@gmail.com)**
+
+💻 GitHub:
+https://github.com/Lokesh7-pqndey
+
+Your feedback helps me improve and build better data-driven solutions. Let's connect and learn together!
